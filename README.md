@@ -1,11 +1,7 @@
 # NexusTech-Elevvo-Task2-Frontend
 A responsive AI solutions landing page with theme switching, interactive components, and modern UI design. Features include a hero slider, pricing cards, testimonials, and FAQ section.
 
-
-# NexusTech - AI-Powered Solutions
-
 A modern, responsive landing page for NexusTech, showcasing AI-powered workflow automation solutions.
-
 ## Features
 
 - **Responsive Design**: Fully responsive layout that works on all devices
