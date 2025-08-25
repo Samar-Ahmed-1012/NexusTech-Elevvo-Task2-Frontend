@@ -20,9 +20,3 @@ A modern, responsive landing page for NexusTech, showcasing AI-powered workflow 
 - Vanilla JavaScript (ES6+)
 - Font Awesome Icons
 - Google Fonts (Inter)
-
-## File Structure
-nexustech-landing/
-├── index.html # Main HTML file
-├── styles.css # All styling with dark/light theme support
-├── script.js # Interactive functionality
